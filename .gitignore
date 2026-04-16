@@ -8,12 +8,14 @@ tests/
 
 # Keep the data directory structure, but ignore data files.
 data/*
+data/**/*
 !data/**/
 !data/.gitkeep
 !data/**/.gitkeep
 
 # Keep the reports directory structure, but ignore report files.
 reports/*
+reports/**/*
 !reports/**/
 !reports/.gitkeep
 !reports/**/.gitkeep
