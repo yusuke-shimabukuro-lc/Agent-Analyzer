@@ -1,0 +1,7 @@
+boto3==1.42.89
+kaleido==1.2.0
+matplotlib==3.10.8
+pandas==3.0.2
+plotly==6.7.0
+python-dotenv==1.2.2
+strands-agents==1.35.0

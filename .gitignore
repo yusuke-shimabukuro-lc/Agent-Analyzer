@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.venv
+.env
+tests/
+
+# Keep the data directory structure, but ignore data files.
+data/*
+!data/**/
+!data/.gitkeep
+!data/**/.gitkeep
+
+# Keep the reports directory structure, but ignore report files.
+reports/*
+!reports/**/
+!reports/.gitkeep
+!reports/**/.gitkeep

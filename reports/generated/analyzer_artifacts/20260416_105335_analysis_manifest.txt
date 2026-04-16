@@ -1,0 +1,49 @@
+{
+  "analysis_id": "eventlog_timeseries_analysis",
+  "timestamp": "2026-04-16 10:53:35",
+  "dataset_info": {
+    "building_id": "10002",
+    "date_range": "2026-03-23 to 2026-03-29",
+    "total_records": 29397,
+    "files_processed": 7
+  },
+  "artifacts": [
+    {
+      "step_id": 1,
+      "name": "combined_eventlog_data",
+      "type": "csv",
+      "description": "統合されたイベントログデータ（全7ファイル）",
+      "path": "/Users/yshimabukuro/dev/analytics-agent/reports/generated/analyzer_artifacts/20260416_105211_combined_eventlog_data.csv"
+    },
+    {
+      "step_id": 2,
+      "name": "hourly_event_counts",
+      "type": "csv",
+      "description": "1時間間隔でのイベントタイプ別集計データ",
+      "path": "/Users/yshimabukuro/dev/analytics-agent/reports/generated/analyzer_artifacts/20260416_105240_hourly_event_counts.csv"
+    },
+    {
+      "step_id": 3,
+      "name": "timeseries_plot",
+      "type": "html",
+      "description": "イベントタイプ別時系列プロット（インタラクティブ）",
+      "path": "/Users/yshimabukuro/dev/analytics-agent/reports/generated/analyzer_artifacts/20260416_105256_timeseries_plot.html"
+    },
+    {
+      "step_id": 4,
+      "name": "analysis_insights",
+      "type": "txt",
+      "description": "時系列パターン分析と考察レポート",
+      "path": "/Users/yshimabukuro/dev/analytics-agent/reports/generated/analyzer_artifacts/20260416_105322_analysis_insights.txt"
+    }
+  ],
+  "key_findings": [
+    "変化記録が全イベントの98.5%を占める支配的なイベントタイプ",
+    "2026-03-23 07:00に最大775件/時の変化記録が発生",
+    "警報関連イベント（発生+復帰）は合計94件発生",
+    "分析期間168時間中、平均175件/時のイベントが発生",
+    "イベント発生パターンに明確な時間帯依存性が存在"
+  ]
+}
+
+マニフェストパス: /Users/yshimabukuro/dev/analytics-agent/reports/generated/analyzer_artifacts/analysis_manifest.json
